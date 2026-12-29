@@ -1,31 +1,27 @@
-# Daily-Expense-Tracker
-expenses = []
 
-def add_expense():
-    name = input("Enter expense name: ")
-    amount = float(input("Enter amount: "))
-    expenses.append({"name": name, "amount": amount})
-    print("Expense added successfully!")
+# Daily Expense Tracker
 
-def view_expenses():
-    total = 0
-    for expense in expenses:
-        print(expense["name"], "₹", expense["amount"])
-        total += expense["amount"]
-    print("Total expenses: ₹", total)
+A simple Python-based application to manage and track daily expenses.
 
-while True:
-    print("\n1. Add Expense")
-    print("2. View Expenses")
-    print("3. Exit")
+## Features
+- Add daily expenses
+- View all recorded expenses
+- Calculate total expenditure
+- Simple menu-driven interface
 
-    choice = input("Choose an option: ")
+## Technologies Used
+- Python 3
 
-    if choice == "1":
-        add_expense()
-    elif choice == "2":
-        view_expenses()
-    elif choice == "3":
-        break
-    else:
-        print("Invalid choice!")
+## How to Run
+
+1. Install Python 3.
+2. Download or clone this repository.
+3. Open the project folder.
+4. Run the following command:
+
+```bash
+python main.py
+```
+
+## Author
+Created as a beginner Python project.
